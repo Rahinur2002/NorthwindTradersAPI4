@@ -18,7 +18,7 @@ public class dbConfig {
 
     public dbConfig(@Value("${datasource.url}") String url,
                     @Value("${datasource.username}") String username,
-                    @Value("${datasource.password})") String password
+                    @Value("${datasource.password}") String password
                     ) {
         basicDataSource = new BasicDataSource();
         basicDataSource.setUrl(url);
